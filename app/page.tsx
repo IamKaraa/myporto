@@ -1,24 +1,35 @@
 "use client";
 
 import { useState, useEffect } from 'react';
+import Image from 'next/image';
 
 // --- DATA PROYEK ---
 const projectsData = [
   {
     id: 1,
-    title: "Drava Data Visualization",
-    category: "Data Analysis",
-    thumbnail: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800",
+    title: "Isq School Online Learning Platform",
+    category: "Web App",
+    thumbnail: "/dokumentasi/isqschool/1.png",
     images: [
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200",
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200"
+      "/dokumentasi/isqschool/1.png",
+      "/dokumentasi/isqschool/Screenshot 2026-06-23 165134.png", // Ditambahkan garis miring awalan
+      "/dokumentasi/isqschool/Screenshot 2026-06-23 165141.png", // Ditambahkan garis miring awalan
+      "/dokumentasi/isqschool/Screenshot 2026-06-23 165148.png", // Ditambahkan garis miring awalan
+      "/dokumentasi/isqschool/Screenshot 2026-06-23 165155.png", // Ditambahkan garis miring awalan
+      "/dokumentasi/isqschool/Screenshot 2026-06-23 165201.png", // Ditambahkan garis miring awalan
+      "/dokumentasi/isqschool/Screenshot 2026-06-23 165238.png", // Ditambahkan garis miring awalan
+      "/dokumentasi/isqschool/Screenshot 2026-06-23 165243.png", // Ditambahkan garis miring awalan
+      "/dokumentasi/isqschool/Screenshot 2026-06-23 165257.png"  // Ditambahkan garis miring awalan
     ],
-    description: "Drava adalah platform berbasis web universal untuk visualisasi dan analisis data time series. Sistem ini dilengkapi dengan fitur pendeteksi anomali (anomaly detection) dan forecasting untuk membantu pengambilan keputusan yang lebih akurat.",
+    description: "Isq School adalah platform berbasis web untuk pembelajaran online yang menyediakan berbagai fitur interaktif untuk meningkatkan pengalaman belajar para siswa.",
     tools: [
       { name: "PHP", icon: "ph-file-code" },
-      { name: "Database", icon: "ph-database" },
-      { name: "Data Viz", icon: "ph-chart-line-up" }
-    ]
+      { name: "MySql", icon: "ph-database" },
+      { name: "HTML", icon: "ph-file-html" },
+      { name: "Laravel", icon: "ph-stack" },
+      { name: "Tailwindcss", icon: "ph-file-css" }
+    ],
+    link: "https://isqschool.my.id"
   },
   {
     id: 2,
@@ -125,6 +136,9 @@ export default function Home() {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const [selectedProject, setSelectedProject] = useState<any>(null);
   const [currentSlide, setCurrentSlide] = useState(0);
+  
+  // --- STATE FULLSCREEN BARU ---
+  const [isFullscreen, setIsFullscreen] = useState(false);
 
   useEffect(() => {
     const handleResize = () => setIsMobile(window.innerWidth < 768);
@@ -180,6 +194,7 @@ export default function Home() {
 
   const closeModal = () => {
     setSelectedProject(null);
+    setIsFullscreen(false); // Pastikan fullscreen mati saat modal ditutup
     document.body.style.overflow = 'unset';
   };
 
@@ -297,7 +312,6 @@ export default function Home() {
           </div>
         </div>
 
-        {/* --- GRID PROYEK (Sudah memanggil array visualProjects) --- */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {visibleProjects.map((project) => (
             <div 
@@ -306,11 +320,7 @@ export default function Home() {
               className="group relative bg-[#1A1A1A] aspect-[4/4.5] rounded-[2rem] overflow-hidden cursor-pointer shadow-sm hover:shadow-xl transition-all duration-300"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img 
-                src={project.thumbnail} 
-                alt={project.title} 
-                className="w-full h-full object-cover opacity-60 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 ease-in-out" 
-              />
+              <img src={project.thumbnail} alt={project.title} className="w-full h-full object-cover opacity-60 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 ease-in-out" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent flex flex-col justify-end p-8 pointer-events-none">
                 <h3 className="text-white text-xl md:text-2xl font-bold translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
                   {project.title}
@@ -329,7 +339,6 @@ export default function Home() {
           )}
         </div>
 
-        {/* --- TOMBOL SEE OTHERS --- */}
         {!showAll && filteredProjects.length > currentLimit && (
           <div className="flex justify-center mt-12">
             <button 
@@ -402,7 +411,7 @@ export default function Home() {
         </div>
       </footer>
 
-      {/* --- MODAL / POPUP OVERLAY --- */}
+      {/* --- MODAL / POPUP UTAMA --- */}
       {selectedProject && (
         <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 md:p-12 bg-black/70 backdrop-blur-sm transition-opacity" onClick={closeModal}>
           <div className="bg-white w-full max-w-6xl max-h-[95vh] rounded-[2rem] overflow-hidden flex flex-col md:flex-row relative shadow-2xl animate-[fadeIn_0.3s_ease-out]" onClick={(e) => e.stopPropagation()}>
@@ -410,8 +419,24 @@ export default function Home() {
               <i className="ph-bold ph-x text-2xl"></i>
             </button>
             <div className="w-full md:w-1/2 relative bg-gray-100 aspect-video md:aspect-auto h-64 md:h-auto group">
+              
+              {/* Gambar dengan Pemicu Layar Penuh */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={selectedProject.images[currentSlide]} alt="Project Slider" className="w-full h-full object-cover" />
+              <img 
+                src={selectedProject.images[currentSlide]} 
+                alt="Project Slider" 
+                className="w-full h-full object-cover cursor-pointer" 
+                onClick={() => setIsFullscreen(true)}
+              />
+              
+              {/* Tombol Expand */}
+              <button 
+                onClick={() => setIsFullscreen(true)} 
+                className="absolute top-4 left-4 z-20 w-10 h-10 bg-black/50 hover:bg-black/70 backdrop-blur-md rounded-full flex items-center justify-center transition-colors text-white opacity-0 group-hover:opacity-100"
+              >
+                <i className="ph-bold ph-corners-out text-xl"></i>
+              </button>
+
               {selectedProject.images.length > 1 && (
                 <>
                   <button onClick={prevSlide} className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full flex items-center justify-center text-black shadow-md opacity-0 group-hover:opacity-100 transition-opacity">
@@ -442,13 +467,64 @@ export default function Home() {
                   ))}
                 </div>
               </div>
-              <button className="mt-12 bg-black text-white px-8 py-3 rounded-full w-max flex items-center gap-2 hover:bg-gray-800 transition-colors">
-                View Live Project <i className="ph-bold ph-arrow-up-right"></i>
-              </button>
+              {/* === TOMBOL VIEW LIVE PROJECT === */}
+              {/* Tombol hanya akan muncul jika data 'link' pada proyek tersebut tidak kosong */}
+              {selectedProject.link && (
+                <a 
+                  href={selectedProject.link} 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  className="mt-12 bg-black text-white px-8 py-3 rounded-full w-max flex items-center gap-2 hover:bg-gray-800 transition-colors"
+                >
+                  View Live Project <i className="ph-bold ph-arrow-up-right"></i>
+                </a>
+              )}
+              {/* ================================ */}
             </div>
           </div>
         </div>
       )}
+
+      {/* --- OVERLAY FULLSCREEN KHUSUS GAMBAR --- */}
+      {selectedProject && isFullscreen && (
+        <div 
+          className="fixed inset-0 z-[200] flex items-center justify-center bg-black/95 backdrop-blur-md transition-opacity"
+          onClick={() => setIsFullscreen(false)} 
+        >
+          <button 
+            onClick={() => setIsFullscreen(false)} 
+            className="absolute top-6 right-6 z-20 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center transition-colors text-white"
+          >
+            <i className="ph-bold ph-corners-in text-2xl"></i>
+          </button>
+
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img 
+            src={selectedProject.images[currentSlide]} 
+            alt="Fullscreen Project" 
+            className="max-w-[90vw] max-h-[90vh] object-contain cursor-default"
+            onClick={(e) => e.stopPropagation()} 
+          />
+
+          {selectedProject.images.length > 1 && (
+            <>
+              <button 
+                onClick={(e) => { e.stopPropagation(); prevSlide(); }} 
+                className="absolute left-4 md:left-10 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white shadow-md transition-colors"
+              >
+                <i className="ph-bold ph-caret-left text-2xl"></i>
+              </button>
+              <button 
+                onClick={(e) => { e.stopPropagation(); nextSlide(); }} 
+                className="absolute right-4 md:right-10 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white shadow-md transition-colors"
+              >
+                <i className="ph-bold ph-caret-right text-2xl"></i>
+              </button>
+            </>
+          )}
+        </div>
+      )}
+      
     </main>
   );
 }
