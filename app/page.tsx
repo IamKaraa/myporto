@@ -33,85 +33,92 @@ const projectsData = [
   },
   {
     id: 2,
-    title: "JHT Simulator System",
+    title: "WEB Profil Desa Sekunyit",
     category: "Web App",
-    thumbnail: "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=800",
+    thumbnail: "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162639.png",
     images: [
-      "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=1200",
-      "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?q=80&w=1200"
+      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162639.png",
+      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162634.png",
+      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162652.png",
+      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162610.png",
+      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162722.png",
+      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162744.png",
+      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162754.png"
+
     ],
-    description: "Sebuah sistem kalkulator simulator Jaminan Hari Tua (JHT) yang dirancang menggunakan formula matematis dan logika terstruktur untuk memproyeksikan saldo jaminan kesehatan bagi para pekerja.",
+    description: "Web profil desa yang menampilkan informasi lengkap tentang Desa Sekunyit, termasuk sejarah, potensi wisata, berita terbaru, dan kontak resmi desa, dan juga dilengkapi fitur pengaduan warga secara online.",
     tools: [
-      { name: "Web Dev", icon: "ph-browsers" },
-      { name: "Calculator", icon: "ph-calculator" }
+      { name: "React", icon: "ph-file-code" },
+      { name: "Postgre", icon: "ph-database" },
+      { name: "Tailwindcss", icon: "ph-file-css" },
+      { name: "Node", icon: "ph-stack" }
     ]
   },
   {
     id: 3,
-    title: "Sistem Manajemen Kos",
-    category: "Web App",
+    title: "Drava Data Visualization ",
+    category: ["Web App", "Data Analysis"],
     thumbnail: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=800",
     images: [
       "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=1200",
       "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=1200"
     ],
-    description: "Aplikasi sistem informasi untuk memanajemen operasional kos-kosan, meliputi pencatatan penghuni, status pembayaran, hingga manajemen fasilitas kamar yang terintegrasi dalam satu dashboard.",
+    description: "Bekerja sama dengan BPJS Ketenagakerjaan, membangun aplikasi sederhana untuk memvisualisasi data dengan mudah dan otomatis.",
     tools: [
-      { name: "Web App", icon: "ph-house-line" },
-      { name: "Code", icon: "ph-code" }
+      { name: "Python", icon: "ph-file-code" }
     ]
   },
-  {
-    id: 4,
-    title: "Stunting Expert System",
-    category: "Data Analysis",
-    thumbnail: "https://images.unsplash.com/photo-1576091160550-2173ff9e5ee5?q=80&w=800",
-    images: [
-      "https://images.unsplash.com/photo-1576091160550-2173ff9e5ee5?q=80&w=1200"
-    ],
-    description: "Sistem pakar yang dikembangkan untuk mendeteksi dan mengkalkulasi stunting pada anak berdasarkan variabel standar dari WHO seperti tinggi, berat badan, dan nutrisi.",
-    tools: [
-      { name: "Logic", icon: "ph-brain" },
-      { name: "Health Tech", icon: "ph-stethoscope" }
-    ]
-  },
-  {
-    id: 5,
-    title: "Smart To Do",
-    category: "Web App",
-    thumbnail: "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=800",
-    images: [
-      "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=1200"
-    ],
-    description: "Aplikasi manajemen tugas (Task Management) yang efisien, dikembangkan menggunakan framework Next.js dan di-deploy ke dalam Oracle Cloud Infrastructure (OCI).",
-    tools: [
-      { name: "Next.js", icon: "ph-atom" },
-      { name: "Cloud", icon: "ph-cloud" }
-    ]
-  },
-  {
-    id: 6,
-    title: "UI/UX Portfolio Design",
-    category: "UI/UX Design",
-    thumbnail: "https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=800",
-    images: [
-      "https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=1200"
-    ],
-    description: "Eksplorasi desain antarmuka (UI) dan pengalaman pengguna (UX) untuk website portofolio profesional bergaya minimalis, lengkap dengan interaksi komponen dan animasi.",
-    tools: [
-      { name: "Figma", icon: "ph-figma-logo" },
-      { name: "Design", icon: "ph-bezier-curve" }
-    ]
-  },
-  {
-    id: 7,
-    title: "Project Tambahan Contoh 1",
-    category: "Web App",
-    thumbnail: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=800",
-    images: ["https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=1200"],
-    description: "Ini adalah proyek demonstrasi tambahan untuk melihat cara kerja sistem see others ketika proyek Anda sudah lebih dari 6.",
-    tools: [{ name: "Next.js", icon: "ph-atom" }]
-  }
+//   {
+//     id: 4,
+//     title: "Stunting Expert System",
+//     category: "Data Analysis",
+//     thumbnail: "https://images.unsplash.com/photo-1576091160550-2173ff9e5ee5?q=80&w=800",
+//     images: [
+//       "https://images.unsplash.com/photo-1576091160550-2173ff9e5ee5?q=80&w=1200"
+//     ],
+//     description: "Sistem pakar yang dikembangkan untuk mendeteksi dan mengkalkulasi stunting pada anak berdasarkan variabel standar dari WHO seperti tinggi, berat badan, dan nutrisi.",
+//     tools: [
+//       { name: "Logic", icon: "ph-brain" },
+//       { name: "Health Tech", icon: "ph-stethoscope" }
+//     ]
+//   },
+//   {
+//     id: 5,
+//     title: "Smart To Do",
+//     category: "Web App",
+//     thumbnail: "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=800",
+//     images: [
+//       "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=1200"
+//     ],
+//     description: "Aplikasi manajemen tugas (Task Management) yang efisien, dikembangkan menggunakan framework Next.js dan di-deploy ke dalam Oracle Cloud Infrastructure (OCI).",
+//     tools: [
+//       { name: "Next.js", icon: "ph-atom" },
+//       { name: "Cloud", icon: "ph-cloud" }
+//     ]
+//   },
+//   {
+//     id: 6,
+//     title: "UI/UX Portfolio Design",
+//     category: "UI/UX Design",
+//     thumbnail: "https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=800",
+//     images: [
+//       "https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=1200"
+//     ],
+//     description: "Eksplorasi desain antarmuka (UI) dan pengalaman pengguna (UX) untuk website portofolio profesional bergaya minimalis, lengkap dengan interaksi komponen dan animasi.",
+//     tools: [
+//       { name: "Figma", icon: "ph-figma-logo" },
+//       { name: "Design", icon: "ph-bezier-curve" }
+//     ]
+//   },
+//   {
+//     id: 7,
+//     title: "Project Tambahan Contoh 1",
+//     category: "Web App",
+//     thumbnail: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=800",
+//     images: ["https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=1200"],
+//     description: "Ini adalah proyek demonstrasi tambahan untuk melihat cara kerja sistem see others ketika proyek Anda sudah lebih dari 6.",
+//     tools: [{ name: "Next.js", icon: "ph-atom" }]
+//   }
 ];
 
 const servicesData = [
