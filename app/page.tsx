@@ -38,12 +38,12 @@ const projectsData = [
     thumbnail: "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162639.png",
     images: [
       "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162639.png",
-      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162634.png",
-      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162652.png",
-      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162610.png",
-      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162722.png",
-      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162744.png",
-      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162754.png"
+      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162834.png",
+      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162852.png",
+      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162910.png",
+      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162922.png",
+      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162944.png",
+      "/dokumentasi/Desa-Sekunyit/Screenshot 2026-08-14 162954.png"
 
     ],
     description: "Web profil desa yang menampilkan informasi lengkap tentang Desa Sekunyit, termasuk sejarah, potensi wisata, berita terbaru, dan kontak resmi desa, dan juga dilengkapi fitur pengaduan warga secara online.",
@@ -56,8 +56,8 @@ const projectsData = [
   },
   {
     id: 3,
-    title: "Drava Data Visualization ",
-    category: ["Web App", "Data Analysis"],
+    title: "Drava Data Visualization",
+    category: ["Data Analysis", "Web App"],
     thumbnail: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=800",
     images: [
       "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=1200",
@@ -68,34 +68,51 @@ const projectsData = [
       { name: "Python", icon: "ph-file-code" }
     ]
   },
-//   {
-//     id: 4,
-//     title: "Stunting Expert System",
-//     category: "Data Analysis",
-//     thumbnail: "https://images.unsplash.com/photo-1576091160550-2173ff9e5ee5?q=80&w=800",
-//     images: [
-//       "https://images.unsplash.com/photo-1576091160550-2173ff9e5ee5?q=80&w=1200"
-//     ],
-//     description: "Sistem pakar yang dikembangkan untuk mendeteksi dan mengkalkulasi stunting pada anak berdasarkan variabel standar dari WHO seperti tinggi, berat badan, dan nutrisi.",
-//     tools: [
-//       { name: "Logic", icon: "ph-brain" },
-//       { name: "Health Tech", icon: "ph-stethoscope" }
-//     ]
-//   },
-//   {
-//     id: 5,
-//     title: "Smart To Do",
-//     category: "Web App",
-//     thumbnail: "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=800",
-//     images: [
-//       "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=1200"
-//     ],
-//     description: "Aplikasi manajemen tugas (Task Management) yang efisien, dikembangkan menggunakan framework Next.js dan di-deploy ke dalam Oracle Cloud Infrastructure (OCI).",
-//     tools: [
-//       { name: "Next.js", icon: "ph-atom" },
-//       { name: "Cloud", icon: "ph-cloud" }
-//     ]
-//   },
+  {
+    id: 4,
+    title: "Manajemen Kelas Bimbel Amfibi",
+    category: "Web App",
+    thumbnail: "/dokumentasi/tmbhklsamfibi/Screenshot 2026-11-26 233842.png",
+    images: [
+      "/dokumentasi/tmbhklsamfibi/Screenshot 2026-11-26 233842.png",
+      "/dokumentasi/tmbhklsamfibi/Screenshot 2026-11-26 233852.png",
+      "/dokumentasi/tmbhklsamfibi/Screenshot 2026-11-26 233904.png",
+      "/dokumentasi/tmbhklsamfibi/Screenshot 2026-11-26 233915.png",
+      "/dokumentasi/tmbhklsamfibi/Screenshot 2026-11-26 233937.png",
+      "/dokumentasi/tmbhklsamfibi/Screenshot 2026-11-26 233949.png",
+      "/dokumentasi/tmbhklsamfibi/Screenshot 2026-11-26 234957.png",
+      "/dokumentasi/tmbhklsamfibi/Screenshot 2026-11-26 234059.png",
+    ],
+    description: "Sistem manajemen kelas tambahan untuk Bimbel Amfibi, yang memungkinkan pengelolaan kelas, siswa, dan materi pembelajaran secara efisien.",
+    tools: [
+      { name: "Tailwindcss", icon: "ph-file-css" },
+      { name: "React", icon: "ph-file-code" },
+      { name: "PHP", icon: "ph-file-code" },
+      { name: "MySql", icon: "ph-database" },
+      { name: "HTML", icon: "ph-file-html" },
+      { name: "Laravel", icon: "ph-stack" }
+    ]
+  },
+  {
+    id: 5,
+    title: "Chicken Chess",
+    category: "Web App",
+    thumbnail: "dokumentasi/cct/Screenshot 2026-11-26 234707.png",
+    images: [
+      "dokumentasi/cct/Screenshot 2026-11-26 234707.png",
+      "dokumentasi/cct/Screenshot 2026-11-26 234727.png",
+      "dokumentasi/cct/Screenshot 2026-11-26 234733.png",
+      "dokumentasi/cct/Screenshot 2026-11-26 234746.png"
+    ],
+    description: "Aplikasi untuk menaungi dan mengelola turnamen dengan tema ayam, termasuk pendaftaran peserta, jadwal pertandingan, dan riwayat pemenang.",
+    tools: [
+      { name: "Tailwindcss", icon: "ph-file-css" },
+      { name: "React", icon: "ph-file-code" },
+      { name: "Supabase", icon: "ph-database" },
+      { name: "Tailwindcss", icon: "ph-file-css" }
+    ],
+    link: "https://chickenchess.id"
+  },
 //   {
 //     id: 6,
 //     title: "UI/UX Portfolio Design",
@@ -156,7 +173,12 @@ export default function Home() {
 
   const filteredProjects = activeCategory === "All Project" 
     ? projectsData 
-    : projectsData.filter((project) => project.category === activeCategory);
+    : projectsData.filter((project) => {
+        if (Array.isArray(project.category)) {
+          return project.category.includes(activeCategory);
+        }
+        return project.category === activeCategory;
+      });
 
   const currentLimit = showAll ? filteredProjects.length : (isMobile ? 3 : 6);
   const visibleProjects = filteredProjects.slice(0, currentLimit);
@@ -251,7 +273,9 @@ export default function Home() {
           </div>
           
           <div>
-            <a href="#" className="bg-[#D7E6FF] px-6 py-2 rounded-full flex items-center lg:text-[16px] gap-2 hover:bg-[#c0d6f9] transition-colors">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=iamkara2813@gmail.com&su=Collaboration%20Inquiry"
+              target="_blank"
+              rel="noopener noreferrer" className="bg-[#D7E6FF] px-6 py-2 rounded-full flex items-center lg:text-[16px] gap-2 hover:bg-[#c0d6f9] transition-colors">
               Let's Collaborate <i className="ph-bold ph-arrow-right"></i>
             </a>
           </div>
@@ -362,7 +386,7 @@ export default function Home() {
       <section id="services" className="bg-[#D7E6FF] py-24 px-6 scroll-mt-12">
         <div className="w-full max-w-[1200px] mx-auto">
           <h3 className="text-[16px] lg:text-[24px] font-medium mb-8 text-black">Services</h3>
-          <div className="flex flex-wrap gap-4 lg:gap-6">
+          <div className="flex flex-wrap gap-4 lg:gap-6 w-full justify-center">
             {servicesData.map((service, index) => (
               <div key={index} className="border border-black/60 px-6 py-4 lg:px-8 lg:py-5 rounded-2xl flex items-center gap-4 w-max hover:bg-white/50 transition-colors cursor-default">
                 <i className={`ph ${service.icon} text-2xl lg:text-[28px] text-[#82A8E5]`}></i>
@@ -376,9 +400,12 @@ export default function Home() {
       {/* CTA Section */}
       <section className="py-28 px-6 text-center bg-white flex flex-col items-center">
         <h2 className="text-[2rem] font-medium tracking-wide mb-10 text-black">Ready to Collaborate?</h2>
-        <button className="bg-[#D7E6FF] w-40 h-15 rounded-full flex items-center justify-center mx-auto hover:bg-[#c0d6f9] transition-colors py-3">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=iamkara2813@gmail.com&su=Collaboration%20Inquiry"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-[#D7E6FF] w-40 h-15 rounded-full flex items-center justify-center mx-auto hover:bg-[#c0d6f9] transition-colors py-3">
           <i className="ph-bold ph-arrow-right lg:text-[40px] text-white"></i>
-        </button>
+        </a>
       </section>
 
       {/* Footer Section */}
@@ -394,9 +421,9 @@ export default function Home() {
               <div>
                 <h4 className="text-[11px] lg:text-[14px] font-semibold tracking-[0.15em] border-b border-black inline-block pb-1 mb-3">Social Media</h4>
                 <div className="flex gap-4 text-[26px]">
-                  <a href="#" className="hover:text-gray-600 transition-colors"><i className="ph ph-github-logo"></i></a>
-                  <a href="#" className="hover:text-gray-600 transition-colors"><i className="ph ph-linkedin-logo"></i></a>
-                  <a href="#" className="hover:text-gray-600 transition-colors"><i className="ph ph-instagram-logo"></i></a>
+                  <a href="https://github.com/IamKaraa" className="hover:text-gray-600 transition-colors"><i className="ph ph-github-logo"></i></a>
+                  <a href="https://www.linkedin.com/in/satriabimabagaskara/" className="hover:text-gray-600 transition-colors"><i className="ph ph-linkedin-logo"></i></a>
+                  <a href="https://www.instagram.com/bmabgskr/" className="hover:text-gray-600 transition-colors"><i className="ph ph-instagram-logo"></i></a>
                 </div>
               </div>
               <div>
