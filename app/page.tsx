@@ -58,10 +58,14 @@ const projectsData = [
     id: 3,
     title: "Drava Data Visualization",
     category: ["Data Analysis", "Web App"],
-    thumbnail: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=800",
+    thumbnail: "/dokumentasi/Drava/image (4).png",
     images: [
-      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=1200",
-      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=1200"
+      "/dokumentasi/Drava/image (2).png",
+      "/dokumentasi/Drava/image (3).png",
+      "/dokumentasi/Drava/image (4).png",
+      "/dokumentasi/Drava/image (5).png",
+      "/dokumentasi/Drava/image (6).png",
+      "/dokumentasi/Drava/image (7).png"
     ],
     description: "Bekerja sama dengan BPJS Ketenagakerjaan, membangun aplikasi sederhana untuk memvisualisasi data dengan mudah dan otomatis.",
     tools: [
